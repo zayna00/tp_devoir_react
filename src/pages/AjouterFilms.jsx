@@ -117,6 +117,8 @@ function AjouterFilm({ onAjouter, films }) {
               <option value="Comédie">Comédie</option>
               <option value="Drame">Drame</option>
               <option value="Horreur">Horreur</option>
+              <option value="Animation">Horreur</option>
+
             </select>
           </div>
 
