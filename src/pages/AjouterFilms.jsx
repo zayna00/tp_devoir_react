@@ -123,7 +123,7 @@ function AjouterFilm({ onAjouter, films }) {
           </div>
 
           <div className="mb-3">
-            <label className="form-label">URL de l'affiche</label>
+            <label className="form-label">URL de l'affiche(facultatif)</label>
             <input
               type="url"
               className="form-control"
